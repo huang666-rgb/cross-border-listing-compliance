@@ -1,0 +1,11 @@
+# 后端专用忽略规则（根目录 .gitignore 也会生效）
+
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# 本地环境变量，仅提交 .env.example
+.env
+.env.*
+!.env.example

@@ -1,0 +1,366 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- 浅色模式（默认） ---------- */
+:root {
+  --app-bg: #f4f8ec;
+  --panel: #ffffff;
+  --panel-soft: #f8fbf1;
+  --panel-hover: #eef5e2;
+  --stroke: rgba(62, 84, 40, 0.1);
+  --stroke-strong: rgba(62, 84, 40, 0.18);
+  --text-primary: #253019;
+  --text-regular: #566244;
+  --text-secondary: #8b957a;
+  --primary: #5aa15a;
+  --primary-2: #e3bd4f;
+  --primary-soft: rgba(122, 175, 96, 0.14);
+  --green: #4f9d57;
+  --orange: #c99a23;
+  --blue: #8cbf4d;
+
+  --input-bg: #f6f9ee;
+  --btn-bg: #ffffff;
+  --btn-hover-bg: #eef4e2;
+  --table-head-bg: #f8fbf1;
+  --table-hover-bg: #f2f7e8;
+  --track-bg: rgba(62, 84, 40, 0.08);
+  --grid-line: rgba(62, 84, 40, 0.06);
+  --chip-bg: rgba(62, 84, 40, 0.05);
+  --scroll-thumb: rgba(62, 84, 40, 0.18);
+  --sidebar-bg: rgba(255, 255, 255, 0.92);
+  --header-bg: rgba(250, 253, 244, 0.75);
+  --glass-bg: rgba(255, 255, 255, 0.9);
+  --shadow-card: 0 18px 44px rgba(56, 78, 36, 0.09);
+  --shadow-soft: 0 10px 28px rgba(56, 78, 36, 0.07);
+  --body-glow:
+    radial-gradient(900px 520px at 8% -8%, rgba(126, 176, 96, 0.2), transparent 60%),
+    radial-gradient(800px 500px at 96% 8%, rgba(240, 210, 120, 0.18), transparent 65%);
+
+  --el-font-family:
+    'Inter', 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    Arial, sans-serif;
+
+  --el-color-primary: #5aa15a;
+  --el-color-primary-light-3: #84bb84;
+  --el-color-primary-light-5: #a6cea6;
+  --el-color-primary-light-7: #c8e1c8;
+  --el-color-primary-light-8: #d9e9d9;
+  --el-color-primary-light-9: #ecf4ec;
+  --el-color-primary-dark-2: #4a8449;
+}
+
+/* ---------- 深色模式 ---------- */
+html.dark {
+  --app-bg: #0c110b;
+  --panel: #131a12;
+  --panel-soft: #172014;
+  --panel-hover: #1c2718;
+  --stroke: rgba(226, 240, 210, 0.08);
+  --stroke-strong: rgba(226, 240, 210, 0.14);
+  --text-primary: #eef4e5;
+  --text-regular: #aab69c;
+  --text-secondary: #7b8870;
+  --primary: #8ecb84;
+  --primary-2: #e9cf7f;
+  --primary-soft: rgba(140, 196, 120, 0.16);
+  --green: #8ecb84;
+  --orange: #e9cf7f;
+  --blue: #c3d97f;
+
+  --input-bg: #182116;
+  --btn-bg: #1a2417;
+  --btn-hover-bg: #21301c;
+  --table-head-bg: #172014;
+  --table-hover-bg: #1c2718;
+  --track-bg: rgba(226, 240, 210, 0.08);
+  --grid-line: rgba(226, 240, 210, 0.05);
+  --chip-bg: rgba(226, 240, 210, 0.04);
+  --scroll-thumb: rgba(226, 240, 210, 0.12);
+  --sidebar-bg: rgba(10, 15, 9, 0.86);
+  --header-bg: rgba(12, 17, 11, 0.55);
+  --glass-bg: rgba(19, 26, 18, 0.82);
+  --shadow-card: 0 18px 44px rgba(0, 0, 0, 0.38);
+  --shadow-soft: 0 10px 26px rgba(0, 0, 0, 0.4);
+  --body-glow:
+    radial-gradient(900px 520px at 8% -8%, rgba(120, 180, 100, 0.16), transparent 60%),
+    radial-gradient(800px 500px at 96% 8%, rgba(230, 200, 110, 0.1), transparent 65%);
+
+  --el-color-primary: #8ecb84;
+  --el-color-primary-light-3: #a8d6a0;
+  --el-color-primary-light-5: #c0e0ba;
+  --el-color-primary-light-7: #d6ecd2;
+  --el-color-primary-light-8: #e3f2e0;
+  --el-color-primary-light-9: rgba(140, 196, 120, 0.14);
+  --el-color-primary-dark-2: #6ea866;
+
+  --el-color-success: #8ecb84;
+  --el-color-warning: #e9cf7f;
+  --el-color-danger: #f0897f;
+  --el-color-info: #9aa78f;
+
+  --el-bg-color: var(--panel);
+  --el-bg-color-page: var(--app-bg);
+  --el-bg-color-overlay: #182117;
+  --el-text-color-primary: var(--text-primary);
+  --el-text-color-regular: var(--text-regular);
+  --el-text-color-secondary: var(--text-secondary);
+  --el-text-color-placeholder: #66735d;
+  --el-border-color: var(--stroke-strong);
+  --el-border-color-light: var(--stroke);
+  --el-border-color-lighter: var(--stroke);
+  --el-border-color-extra-light: var(--stroke);
+  --el-fill-color: #182117;
+  --el-fill-color-light: #1c271a;
+  --el-fill-color-lighter: #202c1d;
+  --el-fill-color-extra-light: #141b12;
+  --el-fill-color-blank: #131a12;
+  --el-mask-color: rgba(4, 7, 4, 0.75);
+  --el-box-shadow-light: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--app-bg);
+  background-image: var(--body-glow);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--el-font-family);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  background-color: var(--scroll-thumb);
+}
+
+/* ---------- 通用文字 ---------- */
+.page-title {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+
+.page-subtitle {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* ---------- 卡片 ---------- */
+.el-card {
+  --el-card-bg-color: var(--panel);
+  --el-card-border-color: var(--stroke);
+  border-radius: var(--radius-lg);
+  background-color: var(--panel);
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow-card);
+  color: var(--text-regular);
+  overflow: hidden;
+}
+
+.el-card__header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--stroke);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.el-card__body {
+  padding: 20px;
+}
+
+/* ---------- 表单控件 ---------- */
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  border-radius: var(--radius-sm);
+  background-color: var(--input-bg);
+  box-shadow: 0 0 0 1px var(--stroke) inset;
+  transition: box-shadow 0.2s ease;
+}
+
+.el-input__wrapper:hover,
+.el-textarea__inner:hover,
+.el-select__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--stroke-strong) inset;
+}
+
+.el-input__wrapper.is-focus,
+.el-select__wrapper.is-focused,
+.el-textarea__inner:focus {
+  box-shadow: 0 0 0 1px var(--primary) inset;
+}
+
+.el-textarea__inner,
+.el-input__inner {
+  color: var(--text-primary);
+}
+
+.el-form-item__label {
+  color: var(--text-regular);
+  font-size: 13px;
+}
+
+/* ---------- 按钮 ---------- */
+.el-button {
+  --el-button-bg-color: var(--btn-bg);
+  --el-button-border-color: var(--stroke-strong);
+  --el-button-text-color: var(--text-regular);
+  --el-button-hover-bg-color: var(--btn-hover-bg);
+  --el-button-hover-border-color: rgba(90, 161, 90, 0.5);
+  --el-button-hover-text-color: var(--text-primary);
+  border-radius: 10px;
+}
+
+.el-button.is-text,
+.el-button.is-link {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.el-button--primary {
+  --el-button-bg-color: transparent;
+  --el-button-border-color: transparent;
+  --el-button-text-color: #fff;
+  --el-button-hover-bg-color: transparent;
+  --el-button-hover-border-color: transparent;
+  --el-button-hover-text-color: #fff;
+  background-image: linear-gradient(135deg, #59a35c, #9abf4a);
+  border: none;
+  color: #fff;
+  box-shadow: 0 10px 26px rgba(138, 164, 60, 0.3);
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-image: linear-gradient(135deg, #6fb673, #adcf5c);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(138, 164, 60, 0.4);
+}
+
+/* ---------- 表格 ---------- */
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: var(--table-head-bg);
+  --el-table-row-hover-bg-color: var(--table-hover-bg);
+  --el-table-border-color: var(--stroke);
+  --el-table-text-color: var(--text-regular);
+  --el-table-header-text-color: var(--text-secondary);
+  /* 固定列会向相邻列投出 10px 阴影（看起来像一条分割线），这里统一关掉 */
+  --el-table-fixed-left-column: none;
+  --el-table-fixed-right-column: none;
+  border-radius: var(--radius-md);
+  background-color: transparent;
+}
+
+.el-table th.el-table__cell {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.el-table .el-table__inner-wrapper::before {
+  background-color: var(--stroke);
+}
+
+.el-table__fixed-right {
+  background-color: var(--panel);
+}
+
+/* Element Plus v2 用 sticky 单元格实现固定列，表格背景设成透明后固定列会透出下层文字，需单独给不透明底色 */
+.el-table .el-table-fixed-column--right,
+.el-table .el-table-fixed-column--left {
+  background-color: var(--panel);
+}
+
+.el-table th.el-table-fixed-column--right,
+.el-table th.el-table-fixed-column--left {
+  background-color: var(--table-head-bg);
+}
+
+.el-table__row:hover .el-table-fixed-column--right,
+.el-table__row:hover .el-table-fixed-column--left {
+  background-color: var(--table-hover-bg);
+}
+
+/* ---------- 其他 Element 细节 ---------- */
+.el-tag {
+  border-radius: 999px;
+}
+
+.el-alert {
+  border-radius: var(--radius-md);
+}
+
+.el-empty__description p {
+  color: var(--text-secondary);
+}
+
+.el-divider {
+  --el-border-color: var(--stroke);
+  --el-text-color-primary: var(--text-secondary);
+}
+
+.el-pagination {
+  --el-pagination-bg-color: transparent;
+  --el-pagination-button-bg-color: var(--btn-bg);
+  --el-pagination-hover-color: var(--primary);
+}
+
+.el-loading-mask {
+  background-color: var(--panel);
+  opacity: 0.7;
+}
+
+.el-dialog {
+  border-radius: var(--radius-lg);
+  background-color: var(--panel);
+  border: 1px solid var(--stroke);
+}
+
+.el-message-box {
+  border-radius: var(--radius-lg);
+  background-color: var(--panel);
+  border: 1px solid var(--stroke);
+}
